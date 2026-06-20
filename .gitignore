@@ -1,0 +1,12 @@
+*.vcd
+*.jou
+*.log
+*.str
+*.cache
+*.tmp
+*.wdb
+*.pb
+*.Xil
+
+smart_home_sim
+smart_home_sim.exe
